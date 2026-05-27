@@ -62,7 +62,7 @@ g++ -Wall -Wextra chess.cpp -o chess
 ### Controls
 - Enter moves in algebraic notation: `[from square] [to square]`
 - Example: `e2 e4` (move pawn from e2 to e4)
-- Type `exit` to quit the game
+- Type `exit` & q to quit the game
 
 ### Board Display
 
