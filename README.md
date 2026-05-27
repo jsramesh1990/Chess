@@ -1,5 +1,5 @@
 
-# Terminal Chess - C++ Edition
+# Chess 
 
 A fully functional chess game implementation in C++ that runs in the Ubuntu 24 terminal. This project demonstrates core chess mechanics with proper move validation, piece movement rules, and turn-based gameplay.
 
