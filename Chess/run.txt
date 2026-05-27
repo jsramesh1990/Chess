@@ -1,0 +1,331 @@
+Compile
+g++ chess.cpp -o chess
+
+Recommended:
+
+g++ -std=c++11 -Wall chess.cpp -o chess
+Run
+./chess
+
+
+Example Output
+Select Time Mode:
+1. Bullet (1 minute)
+2. Blitz  (5 minutes)
+3. Rapid  (15 minutes)
+Choice: 2
+White: 05:00
+Black: 05:00
+
+After White thinks for 10 seconds:
+
+White: 04:50
+Black: 05:00
+
+
+You are playing as:
+
+```text
+White
+```
+
+White always moves first.
+
+Your game expects input in this format:
+
+```text
+[from_square] [to_square]
+```
+
+Example:
+
+```text
+e2 e4
+```
+
+Meaning:
+
+* move piece from `e2`
+* to `e4`
+
+---
+
+# Understanding the Board
+
+```text
+  a b c d e f g h
+8 r n b q k b n r 8
+7 p p p p p p p p 7
+6 . . . . . . . . 6
+5 . . . . . . . . 5
+4 . . . . . . . . 4
+3 . . . . . . . . 3
+2 P P P P P P P P 2
+1 R N B Q K B N R 1
+  a b c d e f g h
+```
+
+---
+
+# Piece Symbols
+
+| Symbol | Piece        |
+| ------ | ------------ |
+| P      | White Pawn   |
+| R      | White Rook   |
+| N      | White Knight |
+| B      | White Bishop |
+| Q      | White Queen  |
+| K      | White King   |
+
+Lowercase letters are Black pieces.
+
+---
+
+# Why Your Moves Were Invalid
+
+---
+
+## Invalid Input
+
+You typed:
+
+```text
+h7
+55
+```
+
+Problem:
+
+* game expects TWO positions on SAME line
+
+Correct format:
+
+```text
+h7 h6
+```
+
+---
+
+## Another Invalid Move
+
+You typed:
+
+```text
+a7 a6
+```
+
+Problem:
+
+* `a7` is a BLACK pawn
+* but current turn is WHITE
+
+White can only move white pieces first.
+
+---
+
+# Valid White Opening Moves
+
+Try any of these:
+
+---
+
+## Move White Pawn
+
+```text
+e2 e4
+```
+
+OR
+
+```text
+d2 d4
+```
+
+OR
+
+```text
+a2 a4
+```
+
+---
+
+## Move White Knight
+
+```text
+g1 f3
+```
+
+OR
+
+```text
+b1 c3
+```
+
+---
+
+# Example Full Game
+
+---
+
+## White Move
+
+```text
+e2 e4
+```
+
+Board updates.
+
+---
+
+## Black Move
+
+```text
+e7 e5
+```
+
+---
+
+## White Move
+
+```text
+g1 f3
+```
+
+---
+
+## Black Move
+
+```text
+b8 c6
+```
+
+---
+
+# Pawn Movement Rules
+
+White pawns:
+
+* move upward
+* can move 2 squares initially
+
+Example:
+
+```text
+e2 e4
+```
+
+Later:
+
+```text
+e4 e5
+```
+
+---
+
+# Knight Movement
+
+Knights move in L-shape.
+
+Example:
+
+```text
+g1 f3
+```
+
+or
+
+```text
+g1 h3
+```
+
+---
+
+# Important Note About Your Current Code
+
+Your chess engine currently:
+
+* does NOT check path blocking
+
+So:
+
+* rooks/bishops/queens may move unrealistically
+
+Example:
+
+```text
+a1 a8
+```
+
+might incorrectly work later.
+
+That’s because path-clear validation is not implemented yet.
+
+---
+
+# Quick Beginner Opening To Try
+
+Type these exactly:
+
+```text
+e2 e4
+e7 e5
+g1 f3
+b8 c6
+f1 c4
+```
+
+You’ll see pieces start developing correctly.
+
+---
+
+# To Quit
+
+Type:
+
+```text
+exit
+```
+
+---
+
+# Basic Coordinate System
+
+```text
+a1 = bottom-left
+h8 = top-right
+```
+
+Example:
+
+```text
+e2
+```
+
+means:
+
+* column `e`
+* row `2`
+
+---
+
+# Easy First Test
+
+Copy this exactly:
+
+```text
+e2 e4
+```
+
+That should work immediately.
+
+
+You can quit using:
+
+q
+
+OR
+
+exit
+
+
