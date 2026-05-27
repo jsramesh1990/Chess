@@ -5,18 +5,18 @@ A fully functional chess game implementation in C++ that runs in the Ubuntu 24 t
 
 ## Features
 
-- ♟️ **Complete chess piece set** with standard starting positions
-- 🔄 **Turn-based gameplay** (White moves first)
-- ✅ **Move validation** for all piece types:
+-  **Complete chess piece set** with standard starting positions
+-  **Turn-based gameplay** (White moves first)
+-  **Move validation** for all piece types:
   - Pawn movement (forward, diagonal capture, starting double move)
   - Rook (horizontal/vertical unlimited)
   - Knight (L-shape jumps)
   - Bishop (diagonal unlimited)
   - Queen (horizontal, vertical, diagonal)
   - King (one square in any direction)
-- 🎯 **Capture mechanics** - opponent pieces are removed
-- 🖥️ **Clean terminal display** with algebraic notation
-- ⌨️ **Standard chess input** format (e.g., "e2 e4")
+-  **Capture mechanics** - opponent pieces are removed
+-  **Clean terminal display** with algebraic notation
+-  **Standard chess input** format (e.g., "e2 e4")
 
 ## Prerequisites
 
@@ -203,14 +203,14 @@ Black move (example: e7 e5): e7 e5
 
 ## What's Implemented vs. What's Missing
 
-### ✅ Implemented
+###  Implemented
 - Board setup and display
 - All piece movement rules
 - Capture mechanics
 - Turn system
 - Basic input validation
 
-### ❌ Not Implemented (Next Challenges)
+###  Not Implemented (Next Challenges)
 - **Check/Checkmate detection** - King safety validation
 - **Castling** - Special king-rook move
 - **En passant** - Special pawn capture
@@ -266,17 +266,17 @@ else if (p.color == Color::BLACK)
 
 After mastering the basic version, try adding:
 
-- 🛡️ **Path blocking** - Prevent pieces from jumping through others
-- 👑 **Check/Checkmate** - King safety validation
-- 🏰 **Castling** - King and rook special move
-- 🔄 **En passant** - Special pawn capture rule
-- ⭐ **Pawn promotion** - Auto-promote to queen (or choice)
-- 📝 **Move history** - Track moves for review
-- 💾 **Save/Load game** - Pause and resume games
-- 🤖 **Simple AI** - Random legal moves or minimax algorithm
-- 🎨 **ncurses GUI** - Better terminal graphics
-- 📊 **PGN export** - Save games in standard format
-- ♟️ **FEN notation** - Load positions from FEN strings
+-  **Path blocking** - Prevent pieces from jumping through others
+-  **Check/Checkmate** - King safety validation
+-  **Castling** - King and rook special move
+-  **En passant** - Special pawn capture rule
+-  **Pawn promotion** - Auto-promote to queen (or choice)
+-  **Move history** - Track moves for review
+-  **Save/Load game** - Pause and resume games
+-  **Simple AI** - Random legal moves or minimax algorithm
+-  **ncurses GUI** - Better terminal graphics
+-  **PGN export** - Save games in standard format
+-  **FEN notation** - Load positions from FEN strings
 
 ## Advanced Enhancement: Path Blocking
 
@@ -324,36 +324,5 @@ debug: $(SOURCES)
 	gdb $(TARGET)-debug
 ```
 
-## Learning Path Progression
 
-After this chess starter, challenge yourself with:
-
-1. **Tic-Tac-Toe** - 2D arrays, win conditions
-2. **Hangman** - Strings, file I/O
-3. **Snake** - Real-time input, ncurses
-4. **Minesweeper** - Recursion, flood fill
-5. **2048** - Matrix manipulation
-6. **Chess** (this project) - Complex logic, move validation
-7. **Chess Engine with AI** - Minimax, alpha-beta pruning
-8. **Go/Baduk** - Complex board game with territory scoring
-
-## Resources
-
-- [Chess Algebraic Notation](https://en.wikipedia.org/wiki/Algebraic_notation_(chess)) - Standard chess notation
-- [FEN Specification](https://en.wikipedia.org/wiki/Forsyth%E2%80%93Edwards_Notation) - Position encoding
-- [C++ Reference](https://en.cppreference.com/) - Standard library documentation
-- [Chess Programming Wiki](https://www.chessprogramming.org/) - Advanced chess engine concepts
-
-## License
-
-Open source for educational purposes.
-
----
-
-## Author
-
-Created as a C++ programming project demonstrating object-oriented design and game logic implementation on Ubuntu 24.
-
-**Checkmate your friends in the terminal! ♔♕♖♗♘♙**
-```
 
